@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Nature's View | Experience Nature Like Never Before</title>
+  <meta name="description"
+    content="A peaceful luxury retreat nestled in the Dhauladhar mountains. Where serenity meets sophistication.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="has-bottom-bar">
+  <div class="page-loader">
+    <div class="loader-ring"></div>
+  </div>
+
+  <!-- Noise Overlay for premium feel -->
+  <div class="noise-overlay"></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="scroll-progress"></div>
+    <div class="logo">
+      <a href="index.html">
+        <div class="logo-icon">N</div>
+        <div class="logo-text">Hotel Nature's View</div>
+      </a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="rooms.html">Rooms</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="theme-toggle" title="Toggle Theme">
+      <span style="font-size: 14px; margin-left: -2px;">🌙</span>
+      <span style="font-size: 14px; margin-right: -2px;">☀️</span>
+      <div class="toggle-ball"></div>
+    </div>
+
+    <div class="nav-cta magnetic">
+      <a href="contact.html" class="btn btn-primary btn-pulse btn-tooltip" data-tooltip="Reserve your room">Book Now</a>
+    </div>
+    <div class="hamburger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html" class="active">Home</a>
+    <a href="rooms.html">Rooms</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+
+    <div class="theme-toggle" style="margin-top: 1rem;" title="Toggle Theme">
+      <span style="font-size: 14px; margin-left: -2px;">🌙</span>
+      <span style="font-size: 14px; margin-right: -2px;">☀️</span>
+      <div class="toggle-ball"></div>
+    </div>
+    <a href="contact.html" class="btn btn-primary btn-pulse" style="margin-top: 2rem;">Book Now</a>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <canvas id="hero-canvas"></canvas>
+      <div class="hero-bg">
+        <img src="https://www.justahotels.com/wp-content/uploads/2023/09/1.jpg" alt="Mountain Background"
+          style="width: 100%; height: 100%; object-fit: cover; opacity: 0.4;">
+      </div>
+      <div class="hero-content reveal">
+        <h1>Experience Nature Like <span class="italic-accent">Never Before</span></h1>
+        <p>A peaceful luxury retreat nestled in the Dhauladhar mountains. Where serenity meets sophistication.</p>
+        <div class="hero-btns">
+          <div class="magnetic"><a href="contact.html" class="btn btn-primary btn-pulse btn-tooltip"
+              data-tooltip="Reserve your room">Book Now</a></div>
+          <div class="magnetic"><a href="rooms.html" class="btn btn-outline">Explore Rooms</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-wrapper">
+      <div class="marquee">
+        <span>Mountain Views &middot; Peaceful Stay &middot; Premium Rooms &middot; Basil Leaf Restaurant &middot;
+          Dharamshala &middot; McLeodganj &middot; Mountain Views &middot; Peaceful Stay &middot; Premium Rooms &middot;
+          Basil Leaf Restaurant &middot; Dharamshala &middot; McLeodganj</span>
+      </div>
+    </div>
+
+    <!-- ROOMS PREVIEW -->
+    <section class="section container">
+      <h2 class="reveal">Signature Rooms</h2>
+      <div class="grid-3 reveal">
+
+        <div class="room-card-wrapper">
+          <div class="room-card" onclick="window.location.href='rooms.html'">
+            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800" class="room-img"
+              alt="Deluxe Room">
+            <div class="room-overlay">
+              <div class="ui-text">Deluxe Room</div>
+              <div class="room-price">₹2,500/night</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="room-card-wrapper">
+          <div class="room-card" onclick="window.location.href='rooms.html'">
+            <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800" class="room-img"
+              alt="Super Deluxe">
+            <div class="room-overlay">
+              <div class="ui-text">Super Deluxe</div>
+              <div class="room-price">₹3,500/night</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="room-card-wrapper">
+          <div class="room-card" onclick="window.location.href='rooms.html'">
+            <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800" class="room-img"
+              alt="Family Suite">
+            <div class="room-overlay">
+              <div class="ui-text">Family Suite</div>
+              <div class="room-price">₹5,500/night</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- AMENITIES -->
+    <section class="section container reveal">
+      <h2>Luxury Amenities</h2>
+      <div class="amenities-grid">
+        <div class="amenity-card">
+          <div class="amenity-icon">📶</div>
+          <div class="ui-text">Free WiFi</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">🚗</div>
+          <div class="ui-text">Secure Parking</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">🍽️</div>
+          <div class="ui-text">Basil Leaf Restaurant</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">🛎️</div>
+          <div class="ui-text">24/7 Room Service</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">🏔️</div>
+          <div class="ui-text">Mountain Views</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">☕</div>
+          <div class="ui-text">Complimentary Breakfast</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">🧺</div>
+          <div class="ui-text">Laundry Service</div>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">🪴</div>
+          <div class="ui-text">Garden Terrace</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESTAURANT (Split Layout) -->
+    <section class="section container">
+      <div class="split reveal">
+        <div class="image-frame">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800" class="image-placeholder"
+            alt="Restaurant">
+        </div>
+        <div>
+          <h2>Basil Leaf <br><span class="italic-accent">Fresh Flavors, Mountain Views</span></h2>
+          <p>Indulge in authentic local Himachali cuisine and global favorites, prepared with fresh, organic
+            ingredients. Enjoy your meal with a panoramic view of the Dhauladhar range.</p>
+          <div class="magnetic"><a href="about.html" class="btn btn-outline">Discover Dining</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT STATS (Split Layout) -->
+    <section class="section container">
+      <div class="split reveal" style="direction: rtl;">
+        <div class="image-frame" style="direction: ltr;">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800" class="image-placeholder"
+            alt="Nature">
+        </div>
+        <div style="direction: ltr;">
+          <h2>A Sanctuary <br><span class="italic-accent">in the Mountains</span></h2>
+          <p>We believe in providing an experience that rejuvenates your soul. Nature's View is more than a hotel; it's
+            your home in the Himalayas.</p>
+          <div class="stats-grid">
+            <div class="stat-item">
+              <h3><span class="stat-number" data-target="5">0</span>★</h3>
+              <div class="ui-text">Luxury Rating</div>
+            </div>
+            <div class="stat-item">
+              <h3>24/7</h3>
+              <div class="ui-text">Service</div>
+            </div>
+            <div class="stat-item">
+              <h3><span class="stat-number" data-target="50">0</span>+</h3>
+              <div class="ui-text">Premium Rooms</div>
+            </div>
+            <div class="stat-item">
+              <h3>∞</h3>
+              <div class="ui-text">Memories</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="section container reveal" style="text-align: center; padding-bottom: 4rem;">
+      <h2 style="font-size: clamp(3rem, 5vw, 5rem);">Book Your Stay <span class="italic-accent">Today</span></h2>
+      <div class="magnetic" style="margin-top: 2rem;">
+        <a href="contact.html" class="btn btn-primary btn-pulse btn-tooltip" data-tooltip="Reserve your room"
+          style="padding: 1.5rem 4rem; font-size: 1.2rem;">Reserve Now</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">
+          <a href="index.html">
+            <div class="logo-icon">N</div>
+            <div class="logo-text">Nature's View</div>
+          </a>
+        </div>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">Where serenity meets sophistication. Your ultimate sanctuary in
+          Dharamshala.</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon">F</a>
+          <a href="#" class="social-icon">IN</a>
+          <a href="#" class="social-icon">TW</a>
+          <a href="#" class="social-icon">YT</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-heading">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Our Rooms</div>
+        <ul class="footer-links">
+          <li><a href="rooms.html">Deluxe Room</a></li>
+          <li><a href="rooms.html">Super Deluxe</a></li>
+          <li><a href="rooms.html">Family Suite</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Contact Info</div>
+        <ul class="footer-links">
+          <li>McLeodganj Bypass Road, Sudher</li>
+          <li>Dharamshala, HP</li>
+          <li><a href="tel:+918350901111">+91 83509 01111</a></li>
+          <li><a href="mailto:naturesviewhotel@gmail.com">naturesviewhotel@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <div>&copy; 2026 Hotel Nature's View. All Rights Reserved.</div>
+      <div>Experience Nature Like Never Before</div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Bar -->
+  <div class="mobile-bottom-bar">
+    <a href="tel:+918350901111">📞 Call</a>
+    <a href="contact.html" class="book-action">Book Now</a>
+    <a href="menu.html">Menu</a>
+  </div>
+
+  <button class="back-to-top" aria-label="Back to Top">&#8593;</button>
+  <a href="https://wa.me/918350901111" class="whatsapp-float" aria-label="Chat with us on WhatsApp" target="_blank">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+      <path
+        d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232" />
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

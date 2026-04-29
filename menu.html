@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Basil Leaf | Hotel Nature's View</title>
+  <meta name="description" content="Explore the menu of Basil Leaf, offering authentic Himachali cuisine and global favorites.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-loader">
+    <div class="loader-ring"></div>
+  </div>
+
+  <!-- Noise Overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="scroll-progress"></div>
+    <div class="logo">
+      <a href="index.html">
+        <div class="logo-icon">N</div>
+        <div class="logo-text">Hotel Nature's View</div>
+      </a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="rooms.html">Rooms</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="menu.html" class="active">Menu</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    
+    <div class="theme-toggle" title="Toggle Theme">
+      <span style="font-size: 14px; margin-left: -2px;">🌙</span>
+      <span style="font-size: 14px; margin-right: -2px;">☀️</span>
+      <div class="toggle-ball"></div>
+    </div>
+
+    <div class="nav-cta magnetic">
+      <a href="contact.html" class="btn btn-primary btn-pulse btn-tooltip" data-tooltip="Reserve your room">Book Now</a>
+    </div>
+    <div class="hamburger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="rooms.html">Rooms</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="menu.html" class="active">Menu</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    
+    <div class="theme-toggle" style="margin-top: 1rem;" title="Toggle Theme">
+      <span style="font-size: 14px; margin-left: -2px;">🌙</span>
+      <span style="font-size: 14px; margin-right: -2px;">☀️</span>
+      <div class="toggle-ball"></div>
+    </div>
+    <a href="contact.html" class="btn btn-primary btn-pulse" style="margin-top: 2rem;">Book Now</a>
+  </div>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="ui-text" style="color: var(--gold); margin-bottom: 0.5rem;">In-House Restaurant &middot; Hotel Nature's View</div>
+      <h1 class="reveal">Basil <span class="italic-accent">Leaf</span></h1>
+      <p class="reveal" style="max-width: 600px; margin: 0 auto;">Our Menu — Fresh Flavors, Mountain Views</p>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section class="section container">
+      <div class="reveal">
+        <!-- Tabs -->
+        <div class="menu-tabs">
+          <button class="menu-tab active" data-target="tab-breakfast">Breakfast (8)</button>
+          <button class="menu-tab" data-target="tab-main">Main Course (8)</button>
+          <button class="menu-tab" data-target="tab-snacks">Snacks (8)</button>
+          <button class="menu-tab" data-target="tab-beverages">Beverages (8)</button>
+          <button class="menu-tab" data-target="tab-desserts">Desserts (6)</button>
+        </div>
+
+        <!-- BREAKFAST TAB -->
+        <div class="menu-content active" id="tab-breakfast">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Aloo Paratha with Curd & Butter</span>
+              </div>
+              <div class="menu-item-price">₹120</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot non-veg"></span>
+                <span class="menu-item-name">Masala Omelette with Toast</span>
+              </div>
+              <div class="menu-item-price">₹100</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Poha / Upma</span>
+              </div>
+              <div class="menu-item-price">₹90</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Pancakes with Honey & Fruits</span>
+              </div>
+              <div class="menu-item-price">₹150</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot non-veg"></span>
+                <span class="menu-item-name">Full English Breakfast</span>
+              </div>
+              <div class="menu-item-price">₹250</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Fresh Fruit Bowl</span>
+              </div>
+              <div class="menu-item-price">₹130</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Idli Sambhar</span>
+              </div>
+              <div class="menu-item-price">₹100</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Tea / Coffee <span style="font-size: 0.8em; opacity: 0.7; font-weight: normal;">(included with room)</span></span>
+              </div>
+              <div class="menu-item-price">₹40</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MAIN COURSE TAB -->
+        <div class="menu-content" id="tab-main">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Dal Makhani with Rice</span>
+              </div>
+              <div class="menu-item-price">₹180</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Paneer Butter Masala</span>
+              </div>
+              <div class="menu-item-price">₹220</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot non-veg"></span>
+                <span class="menu-item-name">Chicken Curry with Naan</span>
+              </div>
+              <div class="menu-item-price">₹280</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Veg Biryani</span>
+              </div>
+              <div class="menu-item-price">₹200</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot non-veg"></span>
+                <span class="menu-item-name">Chicken Biryani</span>
+              </div>
+              <div class="menu-item-price">₹280</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Pasta Arrabbiata</span>
+              </div>
+              <div class="menu-item-price">₹220</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot non-veg"></span>
+                <span class="menu-item-name">Grilled Chicken with Veggies</span>
+              </div>
+              <div class="menu-item-price">₹320</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Rajma Chawal</span>
+              </div>
+              <div class="menu-item-price">₹170</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SNACKS TAB -->
+        <div class="menu-content" id="tab-snacks">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Veg Momos (8 pcs)</span>
+              </div>
+              <div class="menu-item-price">₹120</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot non-veg"></span>
+                <span class="menu-item-name">Chicken Momos (8 pcs)</span>
+              </div>
+              <div class="menu-item-price">₹150</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Paneer Tikka</span>
+              </div>
+              <div class="menu-item-price">₹200</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">French Fries</span>
+              </div>
+              <div class="menu-item-price">₹100</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Veg Spring Rolls</span>
+              </div>
+              <div class="menu-item-price">₹130</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot non-veg"></span>
+                <span class="menu-item-name">Chicken Seekh Kebab</span>
+              </div>
+              <div class="menu-item-price">₹250</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Bruschetta</span>
+              </div>
+              <div class="menu-item-price">₹150</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Nachos with Dip</span>
+              </div>
+              <div class="menu-item-price">₹140</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BEVERAGES TAB -->
+        <div class="menu-content" id="tab-beverages">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Masala Chai</span>
+              </div>
+              <div class="menu-item-price">₹40</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Cold Coffee</span>
+              </div>
+              <div class="menu-item-price">₹80</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Fresh Lime Soda</span>
+              </div>
+              <div class="menu-item-price">₹60</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Mango Lassi</span>
+              </div>
+              <div class="menu-item-price">₹90</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Mineral Water</span>
+              </div>
+              <div class="menu-item-price">₹30</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Fresh Juice (Orange/Mausami)</span>
+              </div>
+              <div class="menu-item-price">₹80</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Hot Chocolate</span>
+              </div>
+              <div class="menu-item-price">₹100</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Mocktail of the Day</span>
+              </div>
+              <div class="menu-item-price">₹120</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DESSERTS TAB -->
+        <div class="menu-content" id="tab-desserts">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Gulab Jamun (2 pcs)</span>
+              </div>
+              <div class="menu-item-price">₹80</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Ice Cream (2 scoops)</span>
+              </div>
+              <div class="menu-item-price">₹100</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Brownie with Ice Cream</span>
+              </div>
+              <div class="menu-item-price">₹150</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Kheer</span>
+              </div>
+              <div class="menu-item-price">₹90</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Fruit Custard</span>
+              </div>
+              <div class="menu-item-price">₹110</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="diet-dot veg"></span>
+                <span class="menu-item-name">Chocolate Mousse</span>
+              </div>
+              <div class="menu-item-price">₹160</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-footer">
+          <p>All prices inclusive of taxes &middot; Timings: 7AM – 10PM</p>
+          <div class="magnetic">
+            <a href="tel:+918350901111" class="btn btn-outline btn-pulse">Call to Order Room Service</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">
+          <a href="index.html">
+            <div class="logo-icon">N</div>
+            <div class="logo-text">Nature's View</div>
+          </a>
+        </div>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">Where serenity meets sophistication. Your ultimate sanctuary in Dharamshala.</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon">F</a>
+          <a href="#" class="social-icon">IN</a>
+          <a href="#" class="social-icon">TW</a>
+          <a href="#" class="social-icon">YT</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-heading">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Our Rooms</div>
+        <ul class="footer-links">
+          <li><a href="rooms.html">Deluxe Room</a></li>
+          <li><a href="rooms.html">Super Deluxe</a></li>
+          <li><a href="rooms.html">Family Suite</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Contact Info</div>
+        <ul class="footer-links">
+          <li>McLeodganj Bypass Road, Sudher</li>
+          <li>Dharamshala, HP</li>
+          <li><a href="tel:+918350901111">+91 83509 01111</a></li>
+          <li><a href="mailto:naturesviewhotel@gmail.com">naturesviewhotel@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <div>&copy; 2026 Hotel Nature's View. All Rights Reserved.</div>
+      <div>Experience Nature Like Never Before</div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to Top">&#8593;</button>
+  <a href="https://wa.me/918350901111" class="whatsapp-float" aria-label="Chat with us on WhatsApp" target="_blank">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

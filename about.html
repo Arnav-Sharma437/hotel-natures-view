@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Hotel Nature's View</title>
+  <meta name="description" content="Discover the story behind Hotel Nature's View.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .story-section {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 4rem 5% 8rem;
+    }
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+    .why-us-card {
+      background-color: var(--accent-bg);
+      padding: 3rem 2rem;
+      border: 1px solid var(--border);
+      transition: all var(--transition-fast);
+      text-align: left;
+    }
+    .why-us-card:hover {
+      background-color: var(--navy-mid);
+      border-color: var(--border-hover);
+      transform: translateY(-5px);
+    }
+    .why-us-icon {
+      font-size: 3rem;
+      margin-bottom: 1.5rem;
+    }
+    .why-us-card h3 {
+      color: var(--gold);
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .why-us-card p {
+      font-size: 1rem;
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-loader">
+    <div class="loader-ring"></div>
+  </div>
+
+  <!-- Noise Overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="scroll-progress"></div>
+    <div class="logo">
+      <a href="index.html">
+        <div class="logo-icon">N</div>
+        <div class="logo-text">Hotel Nature's View</div>
+      </a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="rooms.html">Rooms</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    
+    <div class="theme-toggle" title="Toggle Theme">
+      <span style="font-size: 14px; margin-left: -2px;">🌙</span>
+      <span style="font-size: 14px; margin-right: -2px;">☀️</span>
+      <div class="toggle-ball"></div>
+    </div>
+
+    <div class="nav-cta magnetic">
+      <a href="contact.html" class="btn btn-primary btn-pulse btn-tooltip" data-tooltip="Reserve your room">Book Now</a>
+    </div>
+    <div class="hamburger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="rooms.html">Rooms</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html" class="active">About</a>
+    <a href="contact.html">Contact</a>
+    
+    <div class="theme-toggle" style="margin-top: 1rem;" title="Toggle Theme">
+      <span style="font-size: 14px; margin-left: -2px;">🌙</span>
+      <span style="font-size: 14px; margin-right: -2px;">☀️</span>
+      <div class="toggle-ball"></div>
+    </div>
+    <a href="contact.html" class="btn btn-primary btn-pulse" style="margin-top: 2rem;">Book Now</a>
+  </div>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero" style="background: linear-gradient(rgba(10,10,15,0.7), var(--primary-bg)), url('https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1600') center/cover;">
+      <h1 class="reveal">A Sanctuary <br><span class="italic-accent">in the Mountains</span></h1>
+    </section>
+
+    <!-- STORY SECTION -->
+    <section class="story-section reveal">
+      <p style="font-size: 1.3rem; color: var(--ivory);">Founded with a vision to create an unparalleled escape in the heart of the Himalayas, Hotel Nature's View was born from a deep love for the pristine beauty of Dharamshala.</p>
+      <p>We believe that true luxury lies in harmony with nature. Our property is designed to seamlessly blend modern comforts with the breathtaking natural surroundings, offering our guests a retreat where they can reconnect with themselves and the environment. Every detail, from the architecture to the locally sourced cuisine, reflects our commitment to sustainability and authentic mountain hospitality.</p>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="section container">
+      <h2 class="reveal" style="text-align: center; margin-bottom: 4rem;">Why <span class="italic-accent">Choose Us</span></h2>
+      <div class="why-us-grid reveal">
+        
+        <div class="why-us-card">
+          <div class="why-us-icon">🏔️</div>
+          <h3>Panoramic Mountain Views</h3>
+          <p>Wake up to majestic, unobstructed views of the snow-capped Dhauladhar range from the comfort of your room.</p>
+        </div>
+
+        <div class="why-us-card">
+          <div class="why-us-icon">🌿</div>
+          <h3>Nature-First Philosophy</h3>
+          <p>We incorporate sustainable practices and eco-friendly amenities to ensure our footprint remains as light as the mountain breeze.</p>
+        </div>
+
+        <div class="why-us-card">
+          <div class="why-us-icon">🍲</div>
+          <h3>Authentic Cuisine</h3>
+          <p>Savor traditional Himachali flavors and global delicacies prepared with fresh, organic ingredients at our Basil Leaf restaurant.</p>
+        </div>
+
+        <div class="why-us-card">
+          <div class="why-us-icon">🤝</div>
+          <h3>Warm Hospitality</h3>
+          <p>Our dedicated team provides personalized, 24/7 service, ensuring that every aspect of your stay is flawless and memorable.</p>
+        </div>
+
+        <div class="why-us-card">
+          <div class="why-us-icon">📍</div>
+          <h3>Prime Location</h3>
+          <p>Nestled peacefully away from the crowds, yet conveniently close to McLeodganj's cultural hubs and trekking trails.</p>
+        </div>
+
+        <div class="why-us-card">
+          <div class="why-us-icon">👁️</div>
+          <h3>Our Vision</h3>
+          <p>To be the premier destination for mindful travelers seeking serenity, luxury, and an authentic connection with the Himalayas.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">
+          <a href="index.html">
+            <div class="logo-icon">N</div>
+            <div class="logo-text">Nature's View</div>
+          </a>
+        </div>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">Where serenity meets sophistication. Your ultimate sanctuary in Dharamshala.</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon">F</a>
+          <a href="#" class="social-icon">IN</a>
+          <a href="#" class="social-icon">TW</a>
+          <a href="#" class="social-icon">YT</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-heading">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Our Rooms</div>
+        <ul class="footer-links">
+          <li><a href="rooms.html">Deluxe Room</a></li>
+          <li><a href="rooms.html">Super Deluxe</a></li>
+          <li><a href="rooms.html">Family Suite</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Contact Info</div>
+        <ul class="footer-links">
+          <li>McLeodganj Bypass Road, Sudher</li>
+          <li>Dharamshala, HP</li>
+          <li><a href="tel:+918350901111">+91 83509 01111</a></li>
+          <li><a href="mailto:naturesviewhotel@gmail.com">naturesviewhotel@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <div>&copy; 2026 Hotel Nature's View. All Rights Reserved.</div>
+      <div>Experience Nature Like Never Before</div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to Top">&#8593;</button>
+  <a href="https://wa.me/918350901111" class="whatsapp-float" aria-label="Chat with us on WhatsApp" target="_blank">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
